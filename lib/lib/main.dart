@@ -13,45 +13,32 @@ class TakaBondhuApp extends StatelessWidget {
       debugShowCheckedModeBanner: false,
       title: 'TakaBondhu',
       theme: ThemeData(
-        colorSchemeSeed: Colors.green,
-        useMaterial3: true,
+        primarySwatch: Colors.green,
+        scaffoldBackgroundColor: Colors.white,
       ),
-      home: const HomePage(),
+      home: const HomeScreen(),
     );
   }
 }
 
-class HomePage extends StatelessWidget {
-  const HomePage({super.key});
+class HomeScreen extends StatelessWidget {
+  const HomeScreen({super.key});
 
   @override
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: const Text('টাকা বন্ধু'),
+        title: const Text('টাকাবন্ধু'),
         backgroundColor: Colors.green,
         foregroundColor: Colors.white,
       ),
-      body: Center(
-        child: Column(
-          mainAxisAlignment: MainAxisAlignment.center,
-          children: [
-            const Icon(
-              Icons.account_balance_wallet,
-              size: 80,
-              color: Colors.green,
-            ),
-            const SizedBox(height: 20),
-            const Text(
-              'স্বাগতম TakaBondhu অ্যাপে',
-              style: TextStyle(
-                fontSize: 23,
-                fontWeight: FontWeight.bold,
-              ),
-            ),
-            const SizedBox(height: 12),
-            const Text('আপনার আয় ও ব্যয়ের হিসাব রাখুন'),
-          ],
+      body: const Center(
+        child: Text(
+          'টাকাবন্ধু অ্যাপে স্বাগতম!',
+          style: TextStyle(
+            fontSize: 24,
+            fontWeight: FontWeight.bold,
+          ),
         ),
       ),
     );
